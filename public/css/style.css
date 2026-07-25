@@ -1124,3 +1124,16 @@ input::placeholder {
     width: fit-content;
     margin: auto;
 }
+
+
+/******** PAGE ERRORPAGE ********/
+
+#error-section {
+    width: 720px;
+    height: 500px;
+    margin: auto;
+    margin-bottom: 1em;
+    text-align: center;
+    justify-content: center;
+    background-color: #FAF9F7;
+}
