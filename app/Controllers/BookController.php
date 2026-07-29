@@ -92,7 +92,7 @@ class BookController
 
         $validator = new BookValidator();
 
-        if (!$validator->validateUpdate($title, $author, $description, $availability)) {
+        if (!$validator->validateCreateBook($title, $author, $description, $availability)) {
             Utils::redirectWithMessage("profil", implode(', ', $validator->getErrors()));
             return;
         }
